@@ -83,11 +83,21 @@
 <br>
 
 3. 프로젝트 참여자 <br>
+: 모든 팀원이 프로젝트 기획 및 코드를 관리하고 수정<br>
 * **이산하**  
-역할: wiki page 관리  
-github ID : sanha33 
+역할: <br>
+(1) 프로그램 관리자 <br>
+(2) contributor로부터 pr 받아서 정보 수정<br>
+(3) wiki 내용 구성<br>
+github ID : sanha33 <br>
+
 * **김민상**  
-역할: README.md page 관리  
+역할: <br>
+(1) contributor<br>
+(2) remote repository 정보 수정하여 pr 보내기<br>
+(3) "README.md" 파일 관리<br>
 github ID : 21900094
 <br>
-: 모든 팀원이 프로젝트 기획 및 코드를 관리하고 수정
+
+
+
