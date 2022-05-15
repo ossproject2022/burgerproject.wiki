@@ -36,32 +36,30 @@
 : 버거의 가격,이름, 빵, 소스, 패티를 수정할 수 있다.  <br>
 4) deleteBurger() [이산하 구현] <br>
 : 버거 1개의 정보를 삭제한다. <br> 
-5) saveData() <br>
+5) saveData() [김민상 구현] <br>
 : 현재 저장된 버거들의 정보를 burger.txt 파일에 저장한다.  <br>
-6) loadData()  <br>
+6) loadData() [이산하 구현]  <br>
 : burger.txt 파일에 저장된 버거들의 정보를 읽어들인다. <br> 
 7) selectMenu() [이산하 구현] <br>
 : crud,save,load,search 등 여러가지 명령을 실행할 수 있다. <br> 
 8) listBurger() [김민상 구현] <br>
 : 모든 버거들의 정보를 출력한다.  <br>
-9) searchName()  <br>
+9) searchName() [김민상 구현] <br>
 : 버거의 이름을 검색한다. 검색한 문자열이 포함된 버거를 모두 검색한다. <br>   
-10) searchPrice()  <br>
+10) searchPrice() [이산하 구현]  <br>
 사용자가 입력한 2개의 가격 사이에 있는 모든 버거를 모두 검색한다. <br>  
-11) searchBurger()     <br>
- : 버거에 포함된 빵의 종류, 패티의 종류, 소스의 종류로 버거를 검색한다.  <br>
-
+11) searchBurger() [김민상 구현] <br>
+: 버거에 포함된 빵의 종류, 패티의 종류, 소스의 종류로 버거를 검색한다.  <br>
+12) burgerKing() [이산하 구현] <br>
+: 실제 버거킹 메뉴판을 확인할 수 있다.  <br>
 <h2>3. 협업</h2>  
 <br> 
 1) 개발일지 <br> <br>   
+
 [9주차] <br>
 (1) teamproject를 위한 organization 생성 <br>
 (2) teamproject를 위한 burgerproject repo 생성 <br>
 (3) 함수 정의, 구조체 및 header file 선언, README.md 파일 작성, wiki page 개설 <br><br>
-2) 개발 일정 및 계획 <br><br>
-[9주차] <br>
-(1) 주제 선정 및 기획 <br>
-(2) 함수 정의<br><br>
 [10주차] <br>
 (1) 데이터 정의
 (2) createBurger(), readBurger(), updateBurger(), deleteBurger(), listBurger(), selectMenu() 함수 구현<br>
@@ -71,8 +69,10 @@
 [11주차]<br>
 (1) savaData(), loadData(), searchName(), searchPrice(), searchBurger() 함수 구현 <br>
 (2) 더 세부적인 searchBurger()함수 기능 추가 <br>
-(3) 전반적인 project 마무리 <br><br>
-3) commit convention <br>
+(3) README.md, Wiki page 수정<br>
+(4) 전반적인 project 마무리 <br><br>
+
+2) commit convention <br>
 + feat: 새로운 기능 추가 <br>  
 + fix: 버그 픽스   <br>
 + docs: 문서 수정  <br>
